@@ -80,6 +80,22 @@ nav a:hover {
 .btn:hover {
   background: #1d4ed8;
 }
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white !important;
+  color: white !important;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--color-dark);
+}
 
 /*==== SECTIONS GENERAL ====*/
 section {
